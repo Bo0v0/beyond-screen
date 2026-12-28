@@ -1,5 +1,5 @@
 {
-    "name" : "荧幕 SCREEN",
+    "name" : "影外 BEYOND SCREEN",
     "appid" : "__UNI__F125870",
     "description" : "电影资讯小程序 · 波普艺术 x 孟菲斯",
     "versionName" : "1.0.0",
@@ -46,7 +46,7 @@
         "usingComponents" : true
     },
     "h5" : {
-        "title" : "荧幕 SCREEN",
+        "title" : "影外 BEYOND SCREEN",
         "router" : {
             "mode" : "hash"
         },

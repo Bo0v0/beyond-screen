@@ -762,7 +762,7 @@ export default {
     onShareAppMessage() {
       const m = this.movie || {}
       return {
-        title: (m.title ? m.title + ' · ' : '') + '荧幕 SCREEN',
+        title: (m.title ? m.title + ' · ' : '') + '影外 BEYOND SCREEN',
         path: '/pages/detail/detail?id=' + (m.id || ''),
         imageUrl: m.poster || ''
       }
@@ -770,7 +770,7 @@ export default {
     onShareTimeline() {
       const m = this.movie || {}
       return {
-        title: (m.title ? m.title + ' · ' : '') + '荧幕 SCREEN',
+        title: (m.title ? m.title + ' · ' : '') + '影外 BEYOND SCREEN',
         query: 'id=' + (m.id || ''),
         imageUrl: m.poster || ''
       }

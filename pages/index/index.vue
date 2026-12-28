@@ -273,12 +273,12 @@ export default {
     // 分享首页：应用级转发，答辩演示可直接展示
     onShareAppMessage() {
       return {
-        title: '荧幕 SCREEN · 电影资讯与观影档案',
+        title: '影外 BEYOND SCREEN · 电影资讯与观影档案',
         path: '/pages/index/index'
       }
     },
     onShareTimeline() {
-      return { title: '荧幕 SCREEN · 电影资讯与观影档案' }
+      return { title: '影外 BEYOND SCREEN · 电影资讯与观影档案' }
     },
     metaOf(m) {
       return [m.year, (m.genres || []).join(' / '), m.runtime ? m.runtime + ' min' : '']
