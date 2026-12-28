@@ -1,0 +1,52 @@
+{
+  "bsonType": "object",
+  "required": ["uid", "movie_id", "status"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "description": "观影档案：所有读写经 user-data 云对象完成",
+  "properties": {
+    "_id": {
+      "description": "系统自动生成"
+    },
+    "uid": {
+      "bsonType": "string",
+      "description": "用户标识，云对象内校验",
+      "maxLength": 64
+    },
+    "movie_id": {
+      "bsonType": "string",
+      "description": "影片 id"
+    },
+    "status": {
+      "bsonType": "string",
+      "description": "want 想看 / watching 在看 / watched 已看",
+      "enum": ["want", "watching", "watched"]
+    },
+    "progress": {
+      "bsonType": "int",
+      "description": "观看进度百分比",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "rating": {
+      "bsonType": "int",
+      "description": "我的评分 10 分制，0 表示未评分",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "snapshot": {
+      "bsonType": "object",
+      "description": "影片快照，列表离线渲染用"
+    },
+    "updated_at": {
+      "bsonType": "timestamp"
+    },
+    "created_at": {
+      "bsonType": "timestamp"
+    }
+  }
+}

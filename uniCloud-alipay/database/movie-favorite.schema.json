@@ -1,0 +1,30 @@
+{
+  "bsonType": "object",
+  "required": ["uid", "movie_id"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "description": "收藏：所有读写经 user-data 云对象完成",
+  "properties": {
+    "_id": {
+      "description": "系统自动生成"
+    },
+    "uid": {
+      "bsonType": "string",
+      "maxLength": 64
+    },
+    "movie_id": {
+      "bsonType": "string"
+    },
+    "snapshot": {
+      "bsonType": "object",
+      "description": "影片快照"
+    },
+    "created_at": {
+      "bsonType": "timestamp"
+    }
+  }
+}

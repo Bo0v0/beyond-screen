@@ -1,0 +1,40 @@
+/* 荧幕 SCREEN · 设计变量
+   来源：movie-app-prototype.html（波普艺术 x 孟菲斯）
+   该文件会被自动注入到每个组件的 scss 中，无需 import
+   颜色全部走 CSS 变量：运行时切换主题只需换页面根节点的 .theme-xxx
+   变量默认值定义在 App.vue 的 page 选择器里，这里保留同名 fallback */
+
+$ink: var(--ink, #141110);
+$paper: var(--paper, #FBF8F0);
+$white: var(--white, #FFFFFF);
+
+$magenta: var(--magenta, #FF2D7A);
+$cyan: var(--cyan, #11C8FF);
+$yellow: var(--yellow, #FFD400);
+$violet: var(--violet, #7B4DFF);
+$mint: var(--mint, #7CBF3F);
+$lilac: var(--lilac, #B9A0FF);
+$blue: var(--blue, #2B5BFF);
+
+$gray-1: var(--gray-1, #8A8377);
+$gray-2: var(--gray-2, #C9C2B4);
+
+/* 3px 粗黑描边 / 无模糊硬投影（按 750rpx 设计稿换算） */
+/* --shadow-ink 只在深色主题里覆盖，浅色主题沿用 --ink */
+$shadow-color: var(--shadow-ink, var(--ink, #141110));
+
+$bd: 6rpx solid var(--ink, #141110);
+$bd-thin: 4rpx solid var(--ink, #141110);
+$shadow: 12rpx 12rpx 0 $shadow-color;
+$shadow-sm: 8rpx 8rpx 0 $shadow-color;
+$shadow-xs: 5rpx 5rpx 0 $shadow-color;
+
+/* ===== 字体 ===== */
+$font-sans: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC",
+  "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+$font-serif: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC",
+  Georgia, serif;
+$font-mono: "SF Mono", "Menlo", "Consolas", "Roboto Mono", "Courier New", monospace;
+
+/* 页面左右安全边距 */
+$pad: 36rpx;

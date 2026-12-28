@@ -1,0 +1,67 @@
+{
+  "bsonType": "object",
+  "required": ["uid"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "ID，系统自动生成"
+    },
+    "uid": {
+      "bsonType": "string",
+      "description": "用户标识：账号 uid（U_ 开头）或设备 uid（SC_ 开头）",
+      "label": "用户标识"
+    },
+    "account": {
+      "bsonType": "string",
+      "description": "登录账号，微信/豆瓣绑定时为空",
+      "label": "账号"
+    },
+    "pwd": {
+      "bsonType": "string",
+      "description": "密码哈希（sha256 加盐），仅服务端可写",
+      "label": "密码"
+    },
+    "nickname": {
+      "bsonType": "string",
+      "description": "昵称",
+      "label": "昵称"
+    },
+    "avatar": {
+      "bsonType": "string",
+      "description": "头像地址：base64 data URI（微信头像）或网络图片地址",
+      "label": "头像"
+    },
+    "bio": {
+      "bsonType": "string",
+      "description": "个性签名",
+      "label": "签名"
+    },
+    "provider": {
+      "bsonType": "string",
+      "description": "注册来源：password / wechat / douban / local",
+      "label": "来源"
+    },
+    "douban_id": {
+      "bsonType": "string",
+      "description": "绑定的豆瓣 ID 或主页地址",
+      "label": "豆瓣"
+    },
+    "wx_code_at": {
+      "bsonType": "number",
+      "description": "最近一次微信登录时间戳"
+    },
+    "created_at": {
+      "bsonType": "number",
+      "description": "创建时间戳"
+    },
+    "updated_at": {
+      "bsonType": "number",
+      "description": "更新时间戳"
+    }
+  }
+}

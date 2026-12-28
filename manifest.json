@@ -1,0 +1,58 @@
+{
+    "name" : "荧幕 SCREEN",
+    "appid" : "__UNI__F125870",
+    "description" : "电影资讯小程序 · 波普艺术 x 孟菲斯",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {},
+        "distribute" : {
+            "android" : {
+                "permissions" : []
+            },
+            "ios" : {},
+            "sdkConfigs" : {}
+        }
+    },
+    "quickapp" : {},
+    "mp-weixin" : {
+        "appid" : "wx6a347a4ef512f469",
+        "setting" : {
+            "urlCheck" : false,
+            "es6" : true,
+            "postcss" : true,
+            "minified" : true
+        },
+        "usingComponents" : true,
+        "requiredPrivateInfos" : [ "getLocation" ],
+        "navigateToMiniProgramAppIdList" : [ "wx7ce5b8ce4b97b06b", "wx7564fd5313d24844", "wxdbb4c5f1b8ee7da1" ],
+        "permission" : {
+            "scope.userLocation" : {
+                "desc" : "用于匹配你所在城市的观影团"
+            }
+        }
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "h5" : {
+        "title" : "荧幕 SCREEN",
+        "router" : {
+            "mode" : "hash"
+        },
+        "rpxCalcMaxDeviceWidth" : 1100,
+        "rpxCalcBaseDeviceWidth" : 375,
+        "rpxCalcIncludeWidth" : 750
+    },
+    "vueVersion" : "3"
+}

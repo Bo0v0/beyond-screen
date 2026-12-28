@@ -1,0 +1,43 @@
+{
+  "bsonType": "object",
+  "required": ["uid", "title"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "description": "影评：所有读写经 user-data 云对象完成",
+  "properties": {
+    "_id": {
+      "description": "系统自动生成"
+    },
+    "uid": {
+      "bsonType": "string",
+      "maxLength": 64
+    },
+    "movie_id": {
+      "bsonType": "string"
+    },
+    "title": {
+      "bsonType": "string",
+      "maxLength": 120
+    },
+    "content": {
+      "bsonType": "string",
+      "maxLength": 5000
+    },
+    "rating": {
+      "bsonType": "int",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "time": {
+      "bsonType": "string",
+      "maxLength": 20
+    },
+    "created_at": {
+      "bsonType": "timestamp"
+    }
+  }
+}
